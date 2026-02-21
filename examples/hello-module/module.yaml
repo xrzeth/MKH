@@ -1,0 +1,18 @@
+name: hello-module
+version: 0.1.0
+description: Minimal example module — prints hello and writes output
+
+runtime: node
+install: "npm init -y && npm i"
+run: "node src/index.js"
+
+env:
+  - name: GREETING_NAME
+    required: false
+    description: Name to greet (defaults to "World")
+
+outputs:
+  status: outputs/status.json
+  logs: outputs/logs.txt
+
+tags: [example, test]

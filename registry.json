@@ -1,0 +1,14 @@
+{
+  "version": "1",
+  "updated_at": "2026-02-21",
+  "modules": [
+    {
+      "name": "hello-module",
+      "description": "Minimal example module for testing the module system",
+      "repo": "https://github.com/xrzeth/hello-module",
+      "branch": "main",
+      "tags": ["example", "test"],
+      "status": "active"
+    }
+  ]
+}
